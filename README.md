@@ -42,7 +42,7 @@ Below are the required software programs and set up steps for running this appli
 
 8. Add your PDF and PPTX files to the `input` directory
 
-9. Run the script: `python3 app.py`
+9. Run the script: `python3 python/app.py`
 
 10. Start an HTTP server: `python3 -m http.server`
 
